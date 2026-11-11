@@ -12,7 +12,7 @@
 
 <meta name="author" content="George Moroz" />
 
-<meta name="date" content="2026-07-26" />
+<meta name="date" content="2026-11-11" />
 
 <title>lingtypology: Download typological databases’ data</title>
 
@@ -342,7 +342,7 @@ code > span.er { color: #a61717; background-color: #e3d2d2; }
 <h1 class="title toc-ignore"><code>lingtypology</code>: Download
 typological databases’ data</h1>
 <h4 class="author">George Moroz</h4>
-<h4 class="date">2026-07-26</h4>
+<h4 class="date">2026-11-11</h4>
 
 
 
@@ -357,8 +357,6 @@ Structures</a></li>
 <li><a href="https://afbo.info">Affix Borrowing database</a></li>
 <li><a href="https://sails.clld.org/">South American Indigenous Language
 Structures</a></li>
-<li><a href="https://abvd.eva.mpg.de/austronesian/">Austronesian Basic
-Vocabulary Database</a></li>
 </ul>
 <p>All database function names have identical structure:
 <strong>database_name.feature</strong>. All functions have as first
@@ -448,33 +446,19 @@ work with their ids:</p>
 <span id="cb6-7"><a href="#cb6-7" tabindex="-1"></a>            <span class="at">label =</span> df<span class="sc">$</span>language,</span>
 <span id="cb6-8"><a href="#cb6-8" tabindex="-1"></a>            <span class="at">title =</span> <span class="st">&quot;Are there numeral classifiers?&quot;</span>)</span></code></pre></div>
 </div>
-<div id="abvd" class="section level3">
-<h3>7. ABVD</h3>
-<p>The ABVD database is a lexical database, so it is different from clld
-databases. First of all, ABVD has its own language classification ids.
-The information about the same language from different sources can be
-received from these database different ids. So I select several
-languages and map them coloring by word with the meaning ‘hand’.</p>
-<div class="sourceCode" id="cb7"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb7-1"><a href="#cb7-1" tabindex="-1"></a>df <span class="ot">&lt;-</span> <span class="fu">abvd.feature</span>(<span class="fu">c</span>(<span class="dv">292</span>, <span class="dv">7</span>))</span>
-<span id="cb7-2"><a href="#cb7-2" tabindex="-1"></a><span class="fu">head</span>(df)</span>
-<span id="cb7-3"><a href="#cb7-3" tabindex="-1"></a>new_df <span class="ot">&lt;-</span> df[df<span class="sc">$</span>word <span class="sc">==</span> <span class="st">&quot;hand&quot;</span>,]</span>
-<span id="cb7-4"><a href="#cb7-4" tabindex="-1"></a><span class="fu">map.feature</span>(new_df<span class="sc">$</span>language,</span>
-<span id="cb7-5"><a href="#cb7-5" tabindex="-1"></a>            <span class="at">features =</span> new_df<span class="sc">$</span>item,</span>
-<span id="cb7-6"><a href="#cb7-6" tabindex="-1"></a>            <span class="at">label =</span> new_df<span class="sc">$</span>language)</span></code></pre></div>
-</div>
 <div id="uralex" class="section level3">
-<h3>8. UraLex</h3>
+<h3>7. UraLex</h3>
 <p><code>uralex.feature</code> downloads data from UraLex basic
 vocabulary dataset. Original language names are stored in the
 <code>uralex.name</code> variable. Converted language names for
 <code>map.feature</code> are stored in the <code>language</code>
 variable.</p>
-<div class="sourceCode" id="cb8"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb8-1"><a href="#cb8-1" tabindex="-1"></a>df <span class="ot">&lt;-</span> <span class="fu">uralex.feature</span>()</span>
-<span id="cb8-2"><a href="#cb8-2" tabindex="-1"></a>df <span class="ot">&lt;-</span> df[df<span class="sc">$</span>uralex_mng <span class="sc">==</span> <span class="st">&quot;crush&quot;</span>,]</span>
-<span id="cb8-3"><a href="#cb8-3" tabindex="-1"></a></span>
-<span id="cb8-4"><a href="#cb8-4" tabindex="-1"></a><span class="fu">map.feature</span>(df<span class="sc">$</span>language,</span>
-<span id="cb8-5"><a href="#cb8-5" tabindex="-1"></a>            <span class="at">label =</span> df<span class="sc">$</span>item,</span>
-<span id="cb8-6"><a href="#cb8-6" tabindex="-1"></a>            <span class="at">title =</span> <span class="st">&quot;crush&quot;</span>)</span></code></pre></div>
+<div class="sourceCode" id="cb7"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb7-1"><a href="#cb7-1" tabindex="-1"></a>df <span class="ot">&lt;-</span> <span class="fu">uralex.feature</span>()</span>
+<span id="cb7-2"><a href="#cb7-2" tabindex="-1"></a>df <span class="ot">&lt;-</span> df[df<span class="sc">$</span>uralex_mng <span class="sc">==</span> <span class="st">&quot;crush&quot;</span>,]</span>
+<span id="cb7-3"><a href="#cb7-3" tabindex="-1"></a></span>
+<span id="cb7-4"><a href="#cb7-4" tabindex="-1"></a><span class="fu">map.feature</span>(df<span class="sc">$</span>language,</span>
+<span id="cb7-5"><a href="#cb7-5" tabindex="-1"></a>            <span class="at">label =</span> df<span class="sc">$</span>item,</span>
+<span id="cb7-6"><a href="#cb7-6" tabindex="-1"></a>            <span class="at">title =</span> <span class="st">&quot;crush&quot;</span>)</span></code></pre></div>
 </div>
 
 

@@ -52,14 +52,6 @@ knitr::opts_chunk$set(message= FALSE, eval=FALSE)
 #             label = df$language,
 #             title = "Are there numeral classifiers?")
 
-## ----eval = FALSE-------------------------------------------------------------
-# df <- abvd.feature(c(292, 7))
-# head(df)
-# new_df <- df[df$word == "hand",]
-# map.feature(new_df$language,
-#             features = new_df$item,
-#             label = new_df$language)
-
 ## -----------------------------------------------------------------------------
 # df <- uralex.feature()
 # df <- df[df$uralex_mng == "crush",]
