@@ -1,7 +1,7 @@
 Package: lingtypology
 Type: Package
 Title: Linguistic Typology and Mapping
-Version: 1.1.27
+Version: 1.1.28
 Depends: R (>= 4.2.0)
 Imports: leaflet, leaflet.minicharts, stats, utils, stringdist,
         grDevices, jsonlite
@@ -30,9 +30,9 @@ LazyData: TRUE
 Encoding: UTF-8
 Suggests: knitr, rmarkdown, testthat, MASS, sp, sf, ape
 VignetteBuilder: knitr
-Config/roxygen2/version: 8.1.1
+Config/roxygen2/version: 8.1.2
 NeedsCompilation: no
-Packaged: 2026-11-11 15:28:06 UTC; agricolamz
+Packaged: 2026-12-04 11:02:38 UTC; agricolamz
 Author: George Moroz [aut, cre] (ORCID:
     <https://orcid.org/0000-0003-1990-6083>),
   Kirill Koncha [ctb] (ORCID: <https://orcid.org/0000-0003-0676-2658>),
@@ -41,4 +41,4 @@ Author: George Moroz [aut, cre] (ORCID:
   Ekaterina Zalivina [ctb]
 Maintainer: George Moroz <agricolamz@gmail.com>
 Repository: CRAN
-Date/Publication: 2026-11-11 15:50:02 UTC
+Date/Publication: 2026-12-04 11:20:02 UTC
